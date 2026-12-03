@@ -45,11 +45,11 @@ function header(t, weeks) {
     cells.push(`<rect x="${i * (cell + gap)}" y="${gy + j * (cell + gap)}" width="${cell}" height="${cell}" rx="2.5" fill="${fill}"/>`);
   }));
   const H = gy + 7 * (cell + gap) + 40;
-  return svg(H, 'Lin Zaw. Shared fight against entropy. Founder of Recallr and Rohingya Education, Queens, New York City.', [
+  return svg(H, 'Lin Zaw. Shared fight against entropy. Co-founder of Recallr, founder of Rohingya Education, Queens, New York City.', [
     T(0, 34, 'Lin Zaw', { size: 24, weight: 700, fill: t.ink }),
     `<circle cx="${7 * 24 * CH + 13}" cy="28" r="4.5" fill="${accent(t, blue)}"/>`,
     T(0, 90, 'Shared fight against entropy.', { size: 22, fill: t.ink }),
-    T(0, 122, 'Founder of Recallr and Rohingya Education · Queens, New York City', { size: 16, fill: t.muted }),
+    T(0, 122, 'Co-founder of Recallr · Founder of Rohingya Education · Queens, NYC', { size: 16, fill: t.muted }),
     ...cells,
     T(0, H - 10, '3,164+ contributions across accounts', { size: 14, fill: t.faint }),
   ].join('\n'));
@@ -100,7 +100,7 @@ const groups = [
   { id: 'building', name: 'Building', icon: 'building', color: '#315fd6', rows: [
     { id: 'recallr', title: 'Recallr', tag: 'Building', link: 'recallr-ai.org', href: 'https://recallr-ai.org',
       desc: 'A living memory for everything you read, watch, save, and think. Save it in two taps, ask for it in plain words, and every answer cites your own saves. 740+ on the waitlist before beta.',
-      meta: 'Founder · Product · Engineering' },
+      meta: 'Co-founder · Product · Engineering' },
     { id: 'rohingya', title: 'Rohingya Education', link: 'rohingyaeducation.org', href: 'https://rohingyaeducation.org',
       desc: 'A private coordination platform built to strengthen Rohingya-led education, bringing verified research, camp data, scholarships, outreach, lessons, and the people doing the work into one shared space.',
       meta: 'Founder · Community · Platform' },
@@ -136,7 +136,7 @@ const pic = (file, alt, href) => {
   const p = `<picture><source media="(prefers-color-scheme: dark)" srcset="assets/${file}-dark.svg"><img src="assets/${file}-light.svg" width="100%" alt="${esc(alt)}"></picture>`;
   return href ? `<a href="${href}">${p}</a>` : p;
 };
-const md = [pic('header', 'Lin Zaw. Shared fight against entropy. Founder of Recallr and Rohingya Education, Queens, New York City.', 'https://linzaw.com'), ''];
+const md = [pic('header', 'Lin Zaw. Shared fight against entropy. Co-founder of Recallr, founder of Rohingya Education, Queens, New York City.', 'https://linzaw.com'), ''];
 for (const g of groups) {
   md.push('<br>', '', pic(g.id, `${g.name} ${String(g.rows.length).padStart(2, '0')}`) + '<br>');
   md.push(g.rows.map((r) => pic(`${g.id}-${r.id}`, `${r.title}. ${r.desc}`, r.href)).join('<br>'), '');
