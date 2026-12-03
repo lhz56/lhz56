@@ -118,42 +118,6 @@ const groups = [
     { id: 'enough', title: 'Are we actually doing enough?', href: 'https://lhzsksk.substack.com/p/are-we-actually-doing-enough',
       desc: "You won't notice when the guardrails disappear.", meta: 'Risk · Responsibility' },
   ] },
-  { id: 'shipped', name: 'Shipped', icon: 'folder', color: '#2f7a55', rows: [
-    { id: 'signal', title: 'Signal Studio',
-      desc: 'An agent-ready writing system that turns messy thoughts, links, and saves into publishable work through routed specialists, human review, and feedback loops.',
-      meta: 'Agent orchestration · Python · Content systems · Jun 2026' },
-    { id: 'b2b', title: 'B2B Inventory & Quote Platform',
-      desc: 'A full-stack storefront with searchable inventory, cart, image uploads, a protected admin dashboard, and a server-side quote API with email delivery.',
-      meta: 'Next.js · Supabase · Tailwind · Oct 2025' },
-    { id: 'orbital', title: 'Orbital Mechanics Simulator',
-      desc: 'A solar-system simulation modeling gravitational attraction, planetary velocity, and orbit paths, with both a Python model and an interactive 3D browser version.',
-      meta: 'Python · Pygame · p5.js · WebGL · Jan 2025' },
-  ] },
-  { id: 'experience', name: 'Experience', icon: 'path', color: '#b85d32', rows: [
-    { id: 'ummah', title: 'Ummah', tag: 'Now',
-      desc: 'QA across production workflows for a community platform serving 30,000+ active users in 3,000+ communities.', meta: 'QA · 2026 – now' },
-    { id: 'maxx', title: 'MAXX Potential',
-      desc: 'A software internship: building a site from scratch with a team, across front-end, back-end, and features, against real deadlines.', meta: 'Software developer intern · 2025' },
-  ] },
-  { id: 'foundations', name: 'Foundations', icon: 'pillar', color: '#7d7466', rows: [
-    { id: 'cuny', title: 'CUNY', desc: 'Systems, structures, patience, and the discipline to understand before decorating.', meta: 'Computer science' },
-    { id: 'wmtc', title: 'World Mathematics Team Championship',
-      desc: 'An international mathematics competition between countries: hard problems, a clock, and a team that has to think as one.', meta: 'Mathematics · 2016' },
-  ] },
-  { id: 'more', name: 'More Projects', icon: 'folder', color: '#6657c8', rows: [
-    { id: 'buddy', title: 'Recallr Buddy',
-      desc: 'Recallr living inside the browser: one memory-aware conversation across every tab, page understanding, one-click saves, and a supervised agent that can click, type, navigate, and verify its work in your real session.',
-      meta: 'Chrome extension · Browser agents · 2026' },
-    { id: 'hermes', title: 'Hermes State',
-      desc: 'A persistent state layer for personal AI agents: research pipelines, long-running memory, scheduled intelligence, and recoverable context across tools.',
-      meta: 'Agent infrastructure · Python · 2026' },
-    { id: 'chat', title: 'Java Chat System',
-      desc: 'A multi-client desktop chat system built directly on TCP sockets, with concurrent server threads, named users, private message routing, and a Swing interface.',
-      meta: 'Java · TCP sockets · Concurrency · 2025' },
-    { id: 'solar', title: 'Solar Sizing Calculator',
-      desc: 'An interactive calculator that turns a year of electricity use, regional sun exposure, and panel output into a complete home solar recommendation.',
-      meta: 'JavaScript · Energy modeling · 2024' },
-  ] },
 ];
 
 const calPath = join(here, 'calendar.json');
@@ -177,9 +141,5 @@ for (const g of groups) {
   md.push('<br>', '', pic(g.id, `${g.name} ${String(g.rows.length).padStart(2, '0')}`) + '<br>');
   md.push(g.rows.map((r) => pic(`${g.id}-${r.id}`, `${r.title}. ${r.desc}`, r.href)).join('<br>'), '');
 }
-md.push('<br>', '',
-  '<a href="https://linzaw.com"><img src="https://img.shields.io/badge/linzaw.com-1f2328?style=flat-square" alt="linzaw.com"></a>',
-  '<a href="https://lhzsksk.substack.com"><img src="https://img.shields.io/badge/Substack-ff6719?style=flat-square&logo=substack&logoColor=white" alt="Substack"></a>',
-  '<a href="https://x.com/lhzzhzhz"><img src="https://img.shields.io/badge/X-1f2328?style=flat-square&logo=x&logoColor=white" alt="X"></a>', '');
 writeFileSync(join(here, 'README.md'), md.join('\n'));
 console.log('ok');
