@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="105" viewBox="0 0 880 105" role="img" aria-label="Waves of our own making. On humanity, creation, and the age of artificial intelligence. Humanity · AI">
+<line x1="12" y1="0" x2="12" y2="105" stroke="#d8dee4" stroke-width="1.5"/>
+<line x1="12" y1="25" x2="28" y2="25" stroke="#d8dee4" stroke-width="1.5"/>
+<text x="40" y="31" font-family="ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="19" font-weight="700" fill="#1f2328">Waves of our own making</text>
+<rect x="316.2" y="13" width="102" height="23" rx="5" fill="#ff6719" fill-opacity="0.1"/>
+<circle cx="327.2" cy="24.5" r="3" fill="#ff6719"/>
+<text x="336.2" y="29" font-family="ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" font-style="italic" fill="#ff6719">Start here</text>
+<text x="40" y="66" font-family="ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="16" fill="#656d76">On humanity, creation, and the age of artificial intelligence.</text>
+<text x="40" y="95" font-family="ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="13.5" fill="#8c959f">// Humanity · AI</text>
+</svg>
