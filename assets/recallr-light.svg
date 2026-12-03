@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="236" viewBox="0 0 1200 236" role="img" aria-label="Recallr. A living memory for everything you read, watch, save, and think. Save it in two taps. Ask for it in plain words. Every answer cites your own saves.">
+  <rect x="0.75" y="0.75" width="1198.5" height="234.5" rx="14" fill="#fffefd" stroke="#e6e4e0" stroke-width="1.5"/>
+  <text x="56" y="74" font-family="ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="15" fill="#b9b8b3">01</text>
+  <rect x="88" y="46" width="40" height="40" rx="9" fill="#315fd6"/>
+  <text x="108" y="73" font-family="ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">R</text>
+  <text x="150" y="76" font-family="ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="30" font-weight="700" fill="#171714">Recallr</text>
+  <text x="1144" y="72" font-family="ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="15" fill="#315fd6" text-anchor="end">recallr-ai.org ↗</text>
+  <text x="150" y="122" font-family="ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="17" fill="#8a8984">A living memory for everything you read, watch, save, and think.</text>
+  <text x="150" y="148" font-family="ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="17" fill="#8a8984">Save it in two taps. Ask for it in plain words. Every answer cites your own saves.</text>
+  <rect x="150" y="176" width="241" height="30" rx="6" fill="#e3e9f8"/>
+  <text x="270.5" y="196" font-family="ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700" fill="#315fd6" text-anchor="middle">740+ waitlist before beta</text>
+  <rect x="401" y="176" width="241" height="30" rx="6" fill="#f1efeb"/>
+  <text x="521.5" y="196" font-family="ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="400" fill="#8a8984" text-anchor="middle">iPhone · iPad · Mac · Web</text>
+  <rect x="652" y="176" width="129.2" height="30" rx="6" fill="#f1efeb"/>
+  <text x="716.6" y="196" font-family="ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="400" fill="#8a8984" text-anchor="middle">Chrome agent</text>
+  <text x="1144" y="196" font-family="ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="13.5" fill="#8a8984" text-anchor="end">// Founder · Product · Engineering</text>
+</svg>

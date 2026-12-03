@@ -1,77 +1,75 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="100%" alt="Lin Zaw. I build free Mac apps that teach and listen, and run on the AI you already have.">
-</picture>
+<a href="https://linzaw.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+    <img src="assets/header-light.svg" width="100%" alt="Lin Zaw. I build Recallr, software that remembers the person, not just the prompt. Founder of Recallr and Rohingya Education. Queens, New York City.">
+  </picture>
+</a>
 
-<br>
+### `Building` <sub>03</sub>
 
-I make Mac software I want to use myself: small, private, signed, and free. Most of it runs on the Claude, ChatGPT, Gemini or Copilot plan you already pay for, so there's no API key and no account. Some of it runs on nothing but your Mac.
+<a href="https://recallr-ai.org">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/recallr-dark.svg">
+    <img src="assets/recallr-light.svg" width="100%" alt="01 Recallr: a living memory for everything you read, watch, save, and think. 740+ on the waitlist before beta.">
+  </picture>
+</a>
 
-## Now: Bento
+<a href="https://rohingyaeducation.org">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/rohingya-dark.svg">
+    <img src="assets/rohingya-light.svg" width="100%" alt="02 Rohingya Education: helping Rohingya refugee children in Cox's Bazar keep learning.">
+  </picture>
+</a>
 
-<a href="https://takeitapart.app"><img src="https://raw.githubusercontent.com/lhz56/bento/main/docs/media/banner.png" width="100%" alt="Bento: take software apart"></a>
+<a href="https://github.com/lhz56/bento">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/bento-dark.svg">
+    <img src="assets/bento-light.svg" width="100%" alt="03 Bento: ask anything, get a lesson you can run. Paste any GitHub repo, get its blueprint.">
+  </picture>
+</a>
 
-**Ask anything, get a lesson you can run. Paste any GitHub repo, get its blueprint.** Bento turns a question into a lesson whose code actually runs, and turns a repo into one picture of the app: the parts, the tools, the fragile spots, and the order to read it in.
+### `Writing` <sub>04</sub>
 
-<p>
-  <a href="https://github.com/lhz56/bento-releases/releases/latest/download/Bento-arm64.dmg"><img src="https://img.shields.io/badge/Download-for%20Mac-121212?style=for-the-badge&logo=apple&logoColor=white" alt="Download for Mac"></a>
-  <a href="https://takeitapart.app/try/"><img src="https://img.shields.io/badge/Try%20it-in%20your%20browser-ff8a5b?style=for-the-badge" alt="Try it in your browser"></a>
-  <a href="https://github.com/lhz56/bento"><img src="https://img.shields.io/github/stars/lhz56/bento?style=for-the-badge&logo=github&label=Star&color=121212" alt="Star Bento on GitHub"></a>
-</p>
+| | |
+|---|---|
+| **[Waves of our own making](https://lhzsksk.substack.com/p/waves-of-our-own-making)** &nbsp;<sup>`start here`</sup><br>On humanity, creation, and the age of artificial intelligence. | `Humanity · AI` |
+| **[The People Progress Forgot](https://lhzsksk.substack.com/p/the-people-progress-forgot)**<br>Why modern progress leaves millions behind, and why our solutions still aren't built to win. | `Progress · Inequality` |
+| **[What comes after the systems we inherited?](https://lhzsksk.substack.com/p/what-comes-after-the-systems-we-inherited)**<br>The system is still operating. The foundation is not. | `Systems · Society` |
+| **[Are we actually doing enough?](https://lhzsksk.substack.com/p/are-we-actually-doing-enough)**<br>You won't notice when the guardrails disappear. | `Risk · Responsibility` |
 
-## Also made
+### `Shipped` <sub>03</sub>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/lhz56/lemma-releases/releases/latest">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/lemma-dark.svg">
-          <img src="assets/lemma-light.svg" width="100%" alt="Lemma: math, shown as logic">
-        </picture>
-      </a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/lhz56/murmur">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/murmur-dark.svg">
-          <img src="assets/murmur-light.svg" width="100%" alt="Murmur: private voice typing for the Mac">
-        </picture>
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/lhz56/relay">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/relay-dark.svg">
-          <img src="assets/relay-light.svg" width="100%" alt="Relay: a voice-controlled Mac agent">
-        </picture>
-      </a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/lhz56/atlas-knowledge-canvas">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/atlas-dark.svg">
-          <img src="assets/atlas-light.svg" width="100%" alt="Atlas Canvas: a research canvas for people and AI agents">
-        </picture>
-      </a>
-    </td>
-  </tr>
-</table>
+| | | |
+|---|---|---|
+| **Signal Studio** | An agent-ready writing system that turns messy thoughts, links, and saves into publishable work through routed specialists, human review, and feedback loops. | `Python · Agents` `Jun 2026` |
+| **B2B Inventory & Quote Platform** | A full-stack storefront with searchable inventory, cart, uploads, a protected admin dashboard, and a server-side quote API with email delivery. | `Next.js · Supabase` `Oct 2025` |
+| **Orbital Mechanics Simulator** | Gravitational attraction, planetary velocity, and orbit paths, as a Python model and an interactive 3D browser version. | `Python · WebGL` `Jan 2025` |
 
-## How I build
+### `More` <sub>04</sub>
 
-- **Your AI, not mine.** Bento and Lemma drive the Claude, Codex, Gemini or Copilot command-line tools you're already signed in to, so there's nothing new to pay for.
-- **Your Mac, not a server.** No accounts. Bento has no telemetry, and Murmur never sends your voice anywhere.
-- **Shipped properly.** Bento and Lemma are signed and notarized by Apple and update themselves.
-- **Checked, not trusted.** Lemma's calculator re-checks every line the model writes. Bento runs a lesson's code in front of you.
+| | | |
+|---|---|---|
+| **[Recallr Buddy](https://github.com/lhz56/recallrbuddyextension)** | Recallr inside the browser: one memory-aware conversation across every tab, and a supervised agent that clicks, types, navigates, and verifies its work in your real session. | `Chrome · Browser agents` |
+| **[Hermes State](https://github.com/lhz56/hermes-state)** | A persistent state layer for personal AI agents: research pipelines, long-running memory, scheduled intelligence, recoverable context. | `Agent infra · Python` |
+| **[Murmur](https://github.com/lhz56/murmur)** | Hold Control, talk, and it types. Private dictation that never leaves your Mac. | `Swift · On-device` |
+| **[Lemma](https://github.com/lhz56/lemma-releases/releases/latest)** | Math, shown as logic. Every step carries the reason it's allowed, and a calculator re-checks it. | `Electron · Math` |
 
-**Tools I reach for:** Swift and SwiftUI, Electron, JavaScript and TypeScript, on-device speech, and the Claude, Codex, Gemini and Copilot CLIs.
+### `Experience` &nbsp;·&nbsp; `Foundations`
+
+| | | |
+|---|---|---|
+| **Ummah** &nbsp;<sup>`now`</sup> | QA across production workflows for a community platform serving 30,000+ active users in 3,000+ communities. | `QA · 2026 –` |
+| **MAXX Potential** | Software developer intern: built a site from scratch with a team, front-end to back-end, against real deadlines. | `Intern · 2025` |
+| **CUNY** | Computer science. Systems, structures, patience, and the discipline to understand before decorating. | `CS` |
+| **World Mathematics Team Championship** | An international competition between countries: hard problems, a clock, and a team that has to think as one. | `Math · 2016` |
 
 <br>
 
 <p>
-  <a href="https://takeitapart.app"><img src="https://img.shields.io/badge/takeitapart.app-ff8a5b?style=flat-square&logoColor=white" alt="takeitapart.app"></a>
-  <a href="https://github.com/lhz56?tab=repositories"><img src="https://img.shields.io/badge/all%20repos-121212?style=flat-square&logo=github" alt="All repositories"></a>
+  <a href="https://linzaw.com"><img src="https://img.shields.io/badge/linzaw.com-171714?style=flat-square" alt="linzaw.com"></a>
+  <a href="https://lhzsksk.substack.com"><img src="https://img.shields.io/badge/Substack-ff6719?style=flat-square&logo=substack&logoColor=white" alt="Substack"></a>
+  <a href="https://x.com/lhzzhzhz"><img src="https://img.shields.io/badge/X-171714?style=flat-square&logo=x&logoColor=white" alt="X"></a>
+  <a href="https://recallr-ai.org"><img src="https://img.shields.io/badge/Recallr-315fd6?style=flat-square" alt="Recallr"></a>
 </p>
+
+<sub>Shared fight against entropy.</sub>
