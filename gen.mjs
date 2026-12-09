@@ -109,14 +109,14 @@ const groups = [
       meta: 'macOS · Electron · WebAssembly' },
   ] },
   { id: 'writing', name: 'Writing', icon: 'substack', color: '#ff6719', rows: [
+    { id: 'comfortable', title: 'Comfortable and Powerless', href: 'https://lhzsksk.substack.com/p/comfortable-and-powerless',
+      desc: 'What if the good ending was the bad one?', meta: 'AI · Power' },
     { id: 'waves', title: 'Waves of our own making', tag: 'Start here', href: 'https://lhzsksk.substack.com/p/waves-of-our-own-making',
       desc: 'On humanity, creation, and the age of artificial intelligence.', meta: 'Humanity · AI' },
     { id: 'forgot', title: 'The People Progress Forgot', href: 'https://lhzsksk.substack.com/p/the-people-progress-forgot',
       desc: "Why modern progress leaves millions behind, and why our solutions still aren't built to win.", meta: 'Progress · Inequality' },
     { id: 'after', title: 'What comes after the systems we inherited?', href: 'https://lhzsksk.substack.com/p/what-comes-after-the-systems-we-inherited',
       desc: 'The system is still operating. The foundation is not.', meta: 'Systems · Society' },
-    { id: 'enough', title: 'Are we actually doing enough?', href: 'https://lhzsksk.substack.com/p/are-we-actually-doing-enough',
-      desc: "You won't notice when the guardrails disappear.", meta: 'Risk · Responsibility' },
   ] },
 ];
 
